@@ -1,0 +1,13 @@
+package com.icanio.customer_orders;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class CustomersOrdersApplicationTests {
+
+	@Test
+	void contextLoads() {
+	}
+
+}
